@@ -38,18 +38,40 @@
     a {
       color: LinkText;
     }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
   </style>
 </head>
 <body>
   <main>
+    <nav aria-label="Language and page navigation">
+      <a href="../">Home</a>
+      <a href="../privacy/">Privacy Policy</a>
+      <a href="../uk/support/" lang="uk" hreflang="uk">Українська</a>
+    </nav>
     <h1>Support</h1>
-    <p>For bugs, feature requests, support questions, or privacy questions, open an issue in the <a href="https://github.com/Stradivarius23/home-stuff-inventory-public-pages/issues">Home Stuff Inventory public pages repository</a>.</p>
-
-    <h2>Privacy Policy</h2>
-    <p>Read the <a href="../privacy/">Privacy Policy</a>.</p>
+    <p>For bugs, feature requests, support questions, or privacy questions, open an issue in the <a href="https://github.com/stradivarius-ios-apps/home-stuff-inventory-public-pages/issues">Home Stuff Inventory public pages repository</a>.</p>
 
     <h2>Local-only data</h2>
-    <p>Home Stuff Inventory stores inventory data locally on your device. If you delete the app, local inventory data can be removed unless iOS or device backup behavior preserves it.</p>
+    <p>Home Stuff Inventory stores Inventory data locally on your device. The app does not upload export or backup file contents to the developer or a backend. A destination, provider, app, or recipient you choose in Apple's system file or share UI is controlled by you.</p>
+
+    <h2>Create a readable export</h2>
+    <p>In Settings, open the Data section and choose <strong>Export Inventory</strong>. Review the system share options and choose where to save or send the JSON file. A readable export is for inspection and cannot be used as a restore backup.</p>
+
+    <h2>Create a complete backup</h2>
+    <p>In Settings, choose <strong>Back Up Inventory</strong>, then select a destination in Apple's file exporter. Keep the resulting JSON file somewhere you control and can access later.</p>
+
+    <h2>Restore a compatible backup</h2>
+    <p>In Settings, choose <strong>Restore from Backup</strong> and select a complete backup created by Home Stuff Inventory. Review the backup date, app/schema version, record counts, and any compatibility warning. The app replaces the current Inventory only after you explicitly confirm.</p>
+    <p>Before replacement, the app creates and verifies a local safety backup. If restore fails or is interrupted, reopen the app and let automatic recovery finish. Do not delete the app or the selected backup while troubleshooting. If the app reports that recovery is required, preserve the available files and include the exact message when opening a support issue.</p>
+
+    <h2>Data retention</h2>
+    <p>Deleting the app can remove its local Inventory and recovery data unless iOS or device backup behavior preserves it. Export and backup files remain at the destination you selected until you remove them there.</p>
   </main>
 </body>
 </html>
