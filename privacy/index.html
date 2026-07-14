@@ -48,18 +48,35 @@
     a {
       color: LinkText;
     }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
   </style>
 </head>
 <body>
   <main>
+    <nav aria-label="Language and page navigation">
+      <a href="../">Home</a>
+      <a href="../support/">Support</a>
+      <a href="../uk/privacy/" lang="uk" hreflang="uk">Українська</a>
+    </nav>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: June 22, 2026</p>
+    <p class="updated">Last updated: July 14, 2026</p>
 
-    <p>Home Stuff Inventory does not collect, transmit, sell, or share personal data.</p>
+    <p>Home Stuff Inventory does not automatically collect, transmit, sell, or share personal data. The developer and app backend receive none because the app has no account or backend. You can intentionally export or back up data to a destination, provider, app, or recipient you select in Apple's system UI.</p>
 
     <h2>Local inventory data</h2>
     <p>The app stores your Inventory locally on your device so you can remember where household Items are kept. This can include Item names, Locations, Places, Categories, Quantity, Condition, Icon, Notes, Tags, Search-related app state, recent item view history, and Settings-based list values.</p>
-    <p>This information is not sent to the developer or to third parties.</p>
+    <p>This information is not automatically sent to the developer or third parties. Only a user-initiated export or backup can pass a file to the destination or recipient you choose.</p>
+
+    <h2>Export, backup, and restore</h2>
+    <p>Readable export, complete manual backup, and compatible atomic restore are user-initiated local file workflows. The app creates or reads the selected file on your device. It does not upload file contents to the developer or a backend.</p>
+    <p>When you use Apple's system file picker or share sheet, you choose the destination, file provider, app, or recipient. That choice is controlled by you and may be handled under the selected provider's or recipient's terms.</p>
+    <p>Restore accepts only a validated compatible complete backup, not a readable export. The app shows a summary before replacement and changes the current Inventory only after you explicitly confirm. Before replacement it creates and verifies a complete safety backup in local app recovery storage. If replacement cannot be verified or is interrupted, the app uses that safety data to recover the previous Inventory when possible instead of silently creating an empty Inventory.</p>
 
     <h2>Accounts, analytics, ads, and tracking</h2>
     <p>The current release does not use accounts, analytics, advertising, tracking, backend services, third-party SDKs, or cloud sync.</p>
@@ -68,7 +85,7 @@
     <p>The current release does not request access to location services, contacts, photos, camera, microphone, or other protected device resources.</p>
 
     <h2>Data retention</h2>
-    <p>Your inventory data remains on your device unless you edit or delete it in the app, delete the app, erase the device, or restore device data through iOS backup behavior. Because the app is local-only, deleting the app can remove local inventory data unless iOS or device backup behavior preserves it.</p>
+    <p>Your inventory data and the latest pre-restore safety data remain local to the app unless you edit or delete data, delete the app, erase the device, or restore device data through iOS backup behavior. Export and backup files remain wherever you chose to save or send them; you control their retention there. Deleting the app can remove its local Inventory and recovery data unless iOS or device backup behavior preserves it.</p>
 
     <h2>Future changes</h2>
     <p>If a future version adds online features, third-party services, or new device permissions, this privacy policy and the App Store privacy disclosures will be updated before those features are released.</p>
